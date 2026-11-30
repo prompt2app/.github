@@ -4,11 +4,18 @@
 
 **用 AI 把活干好的实用开源项目 · Practical open-source projects for working with AI**
 
-[Claude 防封指南 claucc.net](https://claucc.net) · [claude-fangfeng](https://github.com/prompt2app/claude-fangfeng) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch)
+[百密 100pass](https://github.com/prompt2app/100pass) · [Claude 防封指南 claucc.net](https://claucc.net) · [claude-fangfeng](https://github.com/prompt2app/claude-fangfeng) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch)
 
 </div>
 
 ---
+
+### 🔐 百密 100pass · Password manager
+
+**[百密 100pass](https://github.com/prompt2app/100pass)：1Password 免费开源的替代品。**
+本地加密的密码管理器，一个主密码管住你所有的账号：Mac / Windows 桌面 App + Chrome / Edge 浏览器插件，一键填充、登录后自动保存、密码生成、两步验证码、弱密码和重复密码检查。Rust + Tauri 开发，密码只在你的电脑上加密保存。
+<br/>
+**A free & open-source 1Password alternative.** Local-first, end-to-end encrypted, with a desktop app for macOS / Windows and a Chrome / Edge extension for autofill.
 
 ### 📦 项目 · Projects
 
