@@ -8,23 +8,11 @@
 <br/>
 Every app here was built with AI — free, open source and ready to use.
 
-[✨ 一句话生成 App](https://prompt2app.dev/create) · [百密 100pass](https://github.com/prompt2app/100pass) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch) · [weblink-launcher](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net)
+[百密 100pass](https://github.com/prompt2app/100pass) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch) · [weblink-launcher](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
 
 </div>
 
 ---
-
-### ✨ 一句话生成 App · Build an app from one sentence
-
-用一句话描述你想要的软件，AI 帮你写出完整工程，并在云端自动打包出 **Windows / macOS / Android** 安装包，下载就能用。
-<br/>
-Describe the app you want in one sentence — AI writes the full project and builds installers for Windows, macOS and Android in the cloud.
-
-👉 **立即体验 Try it：[prompt2app.dev/create](https://prompt2app.dev/create)**
-
-> 🔒 目前为**邀请码内测**，需要邀请码才能使用，可加 QQ 群 **1061861709** 申请。
-> <br/>
-> Currently in invite-only beta — an invite code is required.
 
 ### 💻 Mac + Windows
 
@@ -54,6 +42,18 @@ Describe the app you want in one sentence — AI writes the full project and bui
 | 项目 Project | 说明 Description |
 |---|---|
 | [claude-fangfeng](https://github.com/prompt2app/claude-fangfeng) | Claude 防封指南：风控原理、环境检测、指纹浏览器、Claude Code 教程，在线阅读 [claucc.net](https://claucc.net) · Claude anti-ban guide |
+
+### ✨ 一句话生成 App · Build an app from one sentence
+
+用一句话描述你想要的软件，AI 帮你写出完整工程，并在云端自动打包出 **Windows / macOS / Android** 安装包，下载就能用。
+<br/>
+Describe the app you want in one sentence — AI writes the full project and builds installers for Windows, macOS and Android in the cloud.
+
+👉 **立即体验 Try it：[prompt2app.dev/create](https://prompt2app.dev/create)**
+
+> 🔒 目前为**邀请码内测**，需要邀请码才能使用，可加 QQ 群 **1061861709** 申请。
+> <br/>
+> Currently in invite-only beta — an invite code is required.
 
 ### 🚧 研发中 · In development
 
