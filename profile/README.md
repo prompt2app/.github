@@ -4,9 +4,9 @@
 
 **分享 AI 生成的免费 App · Free apps built with AI**
 
-这里的每个软件都是用 AI 写出来的：免费、开源、下载就能用。
+这里的每个软件都是通过 [prompt2app.dev](https://prompt2app.dev) 在线生成的：一句话描述需求，AI 写出完整工程。免费、开源、下载就能用。
 <br/>
-Every app here was built with AI — free, open source and ready to use.
+Every app here was generated online with [prompt2app.dev](https://prompt2app.dev) — free, open source and ready to use.
 
 [百密 100pass](https://github.com/prompt2app/100pass) · [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch) · [weblink-launcher](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
 
