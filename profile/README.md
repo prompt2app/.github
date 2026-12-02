@@ -8,7 +8,7 @@
 <br/>
 Every app here was built with AI — free, open source and ready to use.
 
-[百密 100pass](https://github.com/prompt2app/100pass) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch) · [weblink-launcher](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
+[百密 100pass](https://github.com/prompt2app/100pass) · [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) · [QuickSwitch](https://github.com/prompt2app/QuickSwitch) · [weblink-launcher](https://github.com/prompt2app/weblink-launcher) · [Claude 防封指南 claucc.net](https://claucc.net) · [✨ 一句话生成 App](https://prompt2app.dev/create)
 
 </div>
 
@@ -36,6 +36,7 @@ Every app here was built with AI — free, open source and ready to use.
 | 插件 Extension | 说明 Description |
 |---|---|
 | [百密 100pass 插件](https://github.com/prompt2app/100pass) | Chrome / Edge 插件，在网页上自动填充和保存密码，配合百密桌面 App 使用 · Autofill for Chrome / Edge |
+| [LocalBlock 本地拦截](https://github.com/prompt2app/LocalBlock) | **BlockSite 免费开源替代，完全本地运行**。Chrome 网站拦截插件：拦截规则和时间表、每日限额、专注计时、统计、密码保护；不要账号、不联网 · 100% offline website blocker for Chrome |
 
 ### 🛠️ 开发辅助 · Developer tools
 
