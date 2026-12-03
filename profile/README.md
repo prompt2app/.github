@@ -55,15 +55,3 @@ Describe the app you want in one sentence — AI writes the full project and bui
 > 🔒 目前为**邀请码内测**，需要邀请码才能使用，可加 QQ 群 **1061861709** 申请。
 > <br/>
 > Currently in invite-only beta — an invite code is required.
-
-### 🚧 研发中 · In development
-
-| 项目 Project | 说明 Description |
-|---|---|
-| [prompt2app](https://github.com/prompt2app/prompt2app) | 一句话，生成一个业务系统（暂未发布）· Generate a business app from one sentence |
-
-### 🤝 参与 · Get involved
-
-欢迎 Star ⭐、提 Issue 和 PR，也欢迎提你想要的免费软件。使用 Claude 遇到问题，可以加 QQ 群 **1061861709** 交流。
-<br/>
-Stars, issues, pull requests and app ideas are all welcome.
